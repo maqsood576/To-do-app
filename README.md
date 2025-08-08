@@ -1,6 +1,6 @@
-# to_do_list
+# To-do-app
 
-A new Flutter project.
+This is a Flutter-based To-Do app that helps you track tasks and reminds you one hour before the due time.
 
 ## Getting Started
 
